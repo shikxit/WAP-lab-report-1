@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>
+        <p>Asha Sharma</p>
+    </h1>
+    <p>Computer engineering student who loves building things for web.</p>
+    <nav>
+        <a href="#about">about</a>
+        <a href="#education">Education</a>
+        <a href="#interest">Interests</a>
+        <a href="#contact">Contact me</a>
+    </nav>
+
+    <section id="about">
+        <h3><strong>About me</strong>
+        </h3>
+        <img src="./hii.jpeg" alt="Asha Sharma" width="300" height="300">
+        <p>I am a third year engineering student. I enjoy solving pronblems with code and I am learnign web development
+            this
+            semester. In my free time I like playing football and cricket and also enjoy watching F1 with my friends.
+        </p>
+        <p>visit <a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a> for my favourite HTML learning place
+        </p>
+    </section>
+    <section id="education">
+        <h3><strong>Education</strong></h3>
+
+        <table border="1" cellspacing="2" cellpadding="3" width="80%">
+            <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+
+            <tr>
+                <td>Bachelor (running)</td>
+                <td>Engineering College</td>
+                <td>2023 - present</td>
+            </tr>
+
+            <tr>
+                <td>+2 Science</td>
+                <td>Higher Secondary School</td>
+                <td>2021 - 2023</td>
+            </tr>
+
+            <tr>
+                <td>SEE</td>
+                <td>Secondary School</td>
+                <td>2021</td>
+            </tr>
+        </table>
+        <h3>
+    </section>
+    <section id="interest">
+        <p><strong>Interest and Goals</strong></p>
+        </h3>
+        <h4><strong>My hobbies</strong></h4>
+        <ul>
+            <li>Playing Football</li>
+            <li>Listening to music</li>
+            <li>Reading Tech Blogs</li>
+            <li>photography</li>
+        </ul>
+        <h4><strong>My Goals This Semester</strong></h4>
+        <ol>
+            <li>Build my own portfolio website</li>
+            <li>Learn javascript properly</li>
+            <li>Photography</li>
+        </ol>
+    </section>
+    <section id="contact">
+        <h3><strong>Contact Me</strong></h3>
+        <form action="#" method="post">
+            <p>
+                <label for="name">Full name:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+            <p>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+            </p>
+            <fieldset>
+                <legend>Gender</legend>
+
+                <input type="radio" name="gender" value="Male">
+                <label>Male</label>
+
+                <input type="radio" name="gender" value="Female">
+                <label>Female</label>
+
+                <input type="radio" name="gender" value="Other">
+                <label>Other</label>
+
+            </fieldset>
+
+            <p>
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="computer">Computer Engineering</option>
+                    <option value="electronics">Electronics Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                </select>
+            </p>
+
+            <fieldset>
+                <legend>Interest</legend>
+
+                <input type="radio" name="WEBDEV" value="WEBDEV">
+                <label>Web Development</label>
+
+                <input type="radio" name="AI" value="AI">
+                <label>AI</label>
+
+                <input type="radio" name="Network" value="Network">
+                <label>Network</label>
+
+            </fieldset>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <button type="send">send</button>
+        </form>
+    </section>
+</body>
+
+</html>
+</body>
+
+</html>
